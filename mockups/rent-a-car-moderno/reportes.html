@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes · Rent-A-Car</title>
+    <link rel="icon" type="image/png" href="penarol.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="index.html">
+            <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#4f7f86"/>
+                <path d="M8 19.5v-3l2.2-4.6A2 2 0 0 1 12 10.8h8a2 2 0 0 1 1.8 1.1l2.2 4.6v3a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1Z" fill="#fff"/>
+                <circle cx="11.5" cy="20.5" r="2" fill="#292c3d" stroke="#fff" stroke-width="1.2"/>
+                <circle cx="20.5" cy="20.5" r="2" fill="#292c3d" stroke="#fff" stroke-width="1.2"/>
+                <path d="M11 16l1.4-3h7.2l1.4 3z" fill="#b8ccd7"/>
+            </svg>
+            Rent-A-Car
+        </a>
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="clientes.html">Clientes</a>
+            <a href="alquiler.html">Alquileres</a>
+            <a href="devolucion.html">Devoluciones</a>
+            <a href="reportes.html" class="active">Reportes</a>
+        </nav>
+    </header>
+    <main class="container ">
+
+<div class="page-head"><div><h1>Reportes</h1><p>Resumen de la actividad del negocio.</p></div></div>
+<div class="card"><h2>Vehículos más alquilados</h2><div class="table-wrap"><table>
+<thead><tr><th>Marca</th><th>Modelo</th><th>Matrícula</th><th>Total alquileres</th></tr></thead><tbody>
+<tr><td>Toyota</td><td>Corolla</td><td><span class="pill">SBA 4821</span></td><td><div class="bar-cell"><div class="bar"><span style="width:100%"></span></div><strong>14</strong></div></td></tr><tr><td>Fiat</td><td>Cronos</td><td><span class="pill">SCD 1093</span></td><td><div class="bar-cell"><div class="bar"><span style="width:79%"></span></div><strong>11</strong></div></td></tr><tr><td>Chevrolet</td><td>Onix</td><td><span class="pill">SAF 7752</span></td><td><div class="bar-cell"><div class="bar"><span style="width:64%"></span></div><strong>9</strong></div></td></tr><tr><td>Volkswagen</td><td>Amarok</td><td><span class="pill">SBE 3310</span></td><td><div class="bar-cell"><div class="bar"><span style="width:43%"></span></div><strong>6</strong></div></td></tr>
+</tbody></table></div></div>
+<div class="card"><h2>Ingresos totales por categoría</h2><div class="table-wrap"><table>
+<thead><tr><th>Categoría</th><th class="num">Total alquileres</th><th>Ingresos totales</th></tr></thead><tbody>
+<tr><td>Sedán</td><td class="num">25</td><td><div class="bar-cell"><div class="bar"><span style="width:100%"></span></div><strong>$312,400.00</strong></div></td></tr><tr><td>Camioneta</td><td class="num">6</td><td><div class="bar-cell"><div class="bar"><span style="width:47%"></span></div><strong>$148,200.00</strong></div></td></tr><tr><td>Económico</td><td class="num">9</td><td><div class="bar-cell"><div class="bar"><span style="width:28%"></span></div><strong>$86,750.00</strong></div></td></tr>
+</tbody></table></div></div>
+    </main>
+    <footer class="footer">Sistema Rent-A-Car · Mateo Chineppe y Lucas Tapia</footer>
+</body>
+</html>

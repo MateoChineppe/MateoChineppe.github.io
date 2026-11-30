@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes · Rent-A-Car</title>
+    <link rel="icon" type="image/png" href="penarol.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="index.html">
+            <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#4f7f86"/>
+                <path d="M8 19.5v-3l2.2-4.6A2 2 0 0 1 12 10.8h8a2 2 0 0 1 1.8 1.1l2.2 4.6v3a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1Z" fill="#fff"/>
+                <circle cx="11.5" cy="20.5" r="2" fill="#292c3d" stroke="#fff" stroke-width="1.2"/>
+                <circle cx="20.5" cy="20.5" r="2" fill="#292c3d" stroke="#fff" stroke-width="1.2"/>
+                <path d="M11 16l1.4-3h7.2l1.4 3z" fill="#b8ccd7"/>
+            </svg>
+            Rent-A-Car
+        </a>
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="clientes.html" class="active">Clientes</a>
+            <a href="alquiler.html">Alquileres</a>
+            <a href="devolucion.html">Devoluciones</a>
+            <a href="reportes.html">Reportes</a>
+        </nav>
+    </header>
+    <main class="container ">
+
+<div class="page-head"><div><h1>Clientes</h1><p>6 clientes registrados</p></div><a href="#" class="btn btn-primary">+ Nuevo cliente</a></div>
+<div class="alert">✓ Cliente creado correctamente</div>
+<div class="table-wrap"><table>
+<thead><tr><th>ID</th><th>Nombre</th><th>Apellido</th><th>Documento</th><th>Email</th><th>Teléfono</th><th class="num">Acciones</th></tr></thead>
+<tbody>
+            <tr>
+                <td class="id">#4</td><td>Sofía</td><td>Álvarez</td><td>4.512.336-1</td><td class="muted">sofia.alvarez@mail.com</td><td>099 512 336</td>
+                <td><div class="actions"><a href="#" class="btn btn-ghost btn-sm">Editar</a><form><button type="button" class="btn btn-danger btn-sm">Eliminar</button></form></div></td>
+            </tr>
+            <tr>
+                <td class="id">#2</td><td>Martín</td><td>Fernández</td><td>3.987.120-4</td><td class="muted">martin.f@mail.com</td><td>098 120 441</td>
+                <td><div class="actions"><a href="#" class="btn btn-ghost btn-sm">Editar</a><form><button type="button" class="btn btn-danger btn-sm">Eliminar</button></form></div></td>
+            </tr>
+            <tr>
+                <td class="id">#5</td><td>Lucía</td><td>González</td><td>5.204.778-9</td><td class="muted">lucia.gonzalez@mail.com</td><td>091 778 203</td>
+                <td><div class="actions"><a href="#" class="btn btn-ghost btn-sm">Editar</a><form><button type="button" class="btn btn-danger btn-sm">Eliminar</button></form></div></td>
+            </tr>
+            <tr>
+                <td class="id">#1</td><td>Juan</td><td>Pérez</td><td>4.101.552-3</td><td class="muted">juanperez@mail.com</td><td>094 552 100</td>
+                <td><div class="actions"><a href="#" class="btn btn-ghost btn-sm">Editar</a><form><button type="button" class="btn btn-danger btn-sm">Eliminar</button></form></div></td>
+            </tr>
+            <tr>
+                <td class="id">#3</td><td>Valentina</td><td>Rodríguez</td><td>4.876.003-2</td><td class="muted">vale.rodriguez@mail.com</td><td>092 003 876</td>
+                <td><div class="actions"><a href="#" class="btn btn-ghost btn-sm">Editar</a><form><button type="button" class="btn btn-danger btn-sm">Eliminar</button></form></div></td>
+            </tr>
+            <tr>
+                <td class="id">#6</td><td>Diego</td><td>Silva</td><td>3.645.219-8</td><td class="muted">diegosilva@mail.com</td><td>095 219 645</td>
+                <td><div class="actions"><a href="#" class="btn btn-ghost btn-sm">Editar</a><form><button type="button" class="btn btn-danger btn-sm">Eliminar</button></form></div></td>
+            </tr></tbody></table></div>
+    </main>
+    <footer class="footer">Sistema Rent-A-Car · Mateo Chineppe y Lucas Tapia</footer>
+</body>
+</html>

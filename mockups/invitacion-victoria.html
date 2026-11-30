@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mockup — Invitación XV Victoria</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Space+Grotesk:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1600px; height: 1000px; overflow: hidden; }
+  body {
+    font-family: "Space Grotesk", sans-serif;
+    background:
+      radial-gradient(ellipse at 70% 55%, rgba(176,38,38,.16), transparent 55%),
+      radial-gradient(ellipse at 20% 0%, #f6ebdb, transparent 60%),
+      linear-gradient(160deg, #efe0c8, #e2c9a6);
+    color: #3a1414;
+    position: relative;
+  }
+  /* texto */
+  .info { position: absolute; left: 90px; top: 120px; width: 470px; }
+  .eyebrow { font-size: 15px; letter-spacing: .32em; text-transform: uppercase; color: #9a6a4e; font-weight: 500; }
+  .title { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 76px; line-height: .98; margin-top: 16px; color: #2b0f0f; }
+  .title em { color: #b3261e; font-style: italic; }
+  .sub { margin-top: 20px; font-size: 19px; line-height: 1.55; color: #6b4a3a; }
+  .feats { list-style: none; margin-top: 36px; display: grid; gap: 14px; }
+  .feats li { display: flex; align-items: center; gap: 14px; font-size: 17px; font-weight: 500; color: #3a1414; }
+  .feats i {
+    width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center;
+    background: #b3261e; color: #fff; font-style: normal; font-size: 17px;
+    box-shadow: 0 6px 14px rgba(179,38,30,.3);
+  }
+  .tool { margin-top: 40px; display: inline-flex; gap: 10px; }
+  .tool span { padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(58,20,20,.2); font-size: 14px; color: #6b4a3a; }
+
+  /* celulares */
+  .phones { position: absolute; right: 70px; top: 0; bottom: 0; width: 900px; }
+  .phone {
+    position: absolute; width: 290px; height: 628px; border-radius: 46px;
+    background: #141012; padding: 11px;
+    box-shadow:
+      0 0 0 2px #2c2426 inset,
+      0 40px 80px rgba(60,20,10,.35),
+      0 12px 24px rgba(60,20,10,.25);
+  }
+  .phone::before { /* isla */
+    content: ""; position: absolute; top: 22px; left: 50%; transform: translateX(-50%);
+    width: 86px; height: 24px; border-radius: 20px; background: #000; z-index: 2;
+  }
+  .screen { width: 100%; height: 100%; border-radius: 36px; overflow: hidden; background: #e8d4b8; }
+  .screen img { width: 100%; display: block; }
+  .p1 .screen img { margin-top: 44px; } /* oculta el pie de Canva */
+  .p1 { left: 40px; top: 230px; transform: rotate(-6deg); }
+  .p2 { left: 305px; top: 150px; z-index: 3; width: 318px; height: 688px; border-radius: 50px; }
+  .p2 .screen { border-radius: 40px; }
+  .p3 { left: 590px; top: 230px; transform: rotate(6deg); }
+
+  .foot { position: absolute; bottom: 38px; left: 90px; font-size: 14px; color: #9a6a4e; letter-spacing: .12em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<div class="info">
+  <div class="eyebrow">Página web · Invitación interactiva</div>
+  <h1 class="title">Mis XV<br><em>Victoria</em></h1>
+  <p class="sub">Invitación de cumpleaños de 15 inspirada en un mundo de maravillas, pensada para abrirse desde el celular.</p>
+  <ul class="feats">
+    <li><i>♪</i>Música de fondo con reproductor</li>
+    <li><i>⏱</i>Cuenta regresiva para la fiesta</li>
+    <li><i>⌖</i>Botón con la ubicación del salón</li>
+    <li><i>✓</i>Confirmación de asistencia por WhatsApp</li>
+  </ul>
+  <div class="tool"><span>Canva Websites</span><span>Diseño web</span><span>Mobile first</span></div>
+</div>
+
+<div class="phones">
+  <div class="phone p1"><div class="screen"><img src="victoria/pantalla-3.png" alt=""></div></div>
+  <div class="phone p2"><div class="screen"><img src="victoria/pantalla-1.png" alt=""></div></div>
+  <div class="phone p3"><div class="screen"><img src="victoria/pantalla-2.png" alt=""></div></div>
+</div>
+
+<div class="foot">Diseño · Mateo Chineppe</div>
+
+</body>
+</html>

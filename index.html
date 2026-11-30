@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mateo Chineppe — Diseño y Desarrollo Web</title>
+  <meta name="description" content="Portfolio de Mateo Chineppe: logos, diseño de camisetas y páginas web para marcas y empresas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== MENÚ ===== -->
+  <header class="nav">
+    <a href="#inicio" class="logo">MC<span>.</span></a>
+    <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== INICIO ===== -->
+    <section id="inicio" class="hero">
+      <p class="hero-tag">Hola, soy</p>
+      <h1 class="hero-title">Mateo Chineppe</h1>
+      <p class="hero-sub">
+        Diseñador y desarrollador web. Creo <strong>logos</strong>, <strong>diseños de camisetas</strong>
+        y <strong>páginas web</strong> para marcas y empresas.
+      </p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-ghost">Contactarme</a>
+      </div>
+    </section>
+
+    <!-- ===== PROYECTOS ===== -->
+    <section id="proyectos" class="section">
+      <h2 class="section-title">Proyectos</h2>
+
+      <div class="filters" role="group" aria-label="Filtrar proyectos">
+        <button class="filter active" data-filter="todos">Todos</button>
+        <button class="filter" data-filter="camisetas">Camisetas</button>
+        <button class="filter" data-filter="web">Páginas web</button>
+      </div>
+
+      <div class="grid">
+        <!--
+          PARA AGREGAR UN PROYECTO: copia un bloque <article> completo y cambia:
+          - data-category: "camisetas" o "web" (para logos: agrega también un botón de filtro "logos")
+          - la imagen: pon tu archivo en la carpeta "img" y usa <img src="img/mi-foto.jpg" alt="...">
+            en lugar del <div class="card-thumb ...">
+          - cliente, título, descripción, etiquetas y enlaces
+        -->
+
+        <!-- CAMISETA: ALMACÉN EL BUEN PUNTO (proyecto real) -->
+        <article class="card" data-category="camisetas">
+          <a href="img/el-buen-punto-camiseta.png" target="_blank" rel="noopener" class="card-img-link">
+            <img class="card-img" src="img/el-buen-punto-camiseta.png" alt="Camiseta azul marino de Almacén El Buen Punto: logo BP en el pecho y logo completo en la espalda">
+          </a>
+          <div class="card-body">
+            <p class="card-client">Camiseta · Almacén El Buen Punto</p>
+            <h3>Camiseta para almacén</h3>
+            <p>Camiseta azul marino con la marca en amarillo: monograma BP en el pecho y el logo completo en la espalda.</p>
+            <ul class="tags"><li>Estampado</li><li>Branding</li></ul>
+            <div class="card-links">
+              <a href="img/el-buen-punto-camiseta.png" target="_blank" rel="noopener">Ver en grande ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PÁGINA WEB: INVITACIÓN XV VICTORIA (proyecto real) -->
+        <article class="card" data-category="web">
+          <a href="https://15invitacionvictoria15.my.canva.site/" target="_blank" rel="noopener" class="card-img-link">
+            <img class="card-img" src="img/invitacion-victoria.png" alt="Invitación web de 15 años de Victoria vista en tres celulares">
+          </a>
+          <div class="card-body">
+            <p class="card-client">Página web · Invitación de 15</p>
+            <h3>Invitación interactiva XV Victoria</h3>
+            <p>Invitación web de cumpleaños con música, cuenta regresiva, ubicación del salón y confirmación por WhatsApp.</p>
+            <ul class="tags"><li>Canva Websites</li><li>Diseño web</li><li>Mobile first</li></ul>
+            <div class="card-links">
+              <a href="https://15invitacionvictoria15.my.canva.site/" target="_blank" rel="noopener">Ver sitio ↗</a>
+              <a href="img/invitacion-victoria.png" target="_blank" rel="noopener">Ver imagen ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PÁGINA WEB: SISTEMA RENT-A-CAR (proyecto real) -->
+        <article class="card" data-category="web">
+          <a href="img/rent-a-car-moderno.png" target="_blank" rel="noopener" class="card-img-link">
+            <img class="card-img" src="img/rent-a-car-moderno.png" alt="Pantallas del sistema Rent-A-Car: inicio, listado de clientes y reportes">
+          </a>
+          <div class="card-body">
+            <p class="card-client">Sistema web · Alquiler de autos</p>
+            <h3>Sistema Rent-A-Car</h3>
+            <p>Sistema de gestión para un local de alquiler de autos: clientes, alquileres, devoluciones y reportes de ingresos. Hecho con Lucas Tapia.</p>
+            <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+            <div class="card-links">
+              <a href="img/rent-a-car-moderno.png" target="_blank" rel="noopener">Ver imagen ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PÁGINA WEB: ALMACÉN LA RAMBLA (proyecto real, con demo) -->
+        <article class="card" data-category="web">
+          <a href="proyectos/tienda/index.html" target="_blank" rel="noopener" class="card-img-link">
+            <img class="card-img" src="img/tienda-la-rambla.png" alt="App de caja y stock Almacén La Rambla: pantallas de venta, inventario y resumen">
+          </a>
+          <div class="card-body">
+            <p class="card-client">App web · Punto de venta</p>
+            <h3>Almacén La Rambla</h3>
+            <p>Sistema de caja y stock para un almacén: ventas con cálculo de vuelto, inventario con alertas, historial y resumen de ganancias.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="card-links">
+              <a href="proyectos/tienda/index.html" target="_blank" rel="noopener">Probar demo ↗</a>
+              <a href="img/tienda-la-rambla.png" target="_blank" rel="noopener">Ver imagen ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SERVICIOS ===== -->
+    <section id="servicios" class="section">
+      <h2 class="section-title">Servicios</h2>
+      <div class="services">
+        <div class="service">
+          <div class="service-icon">✏️</div>
+          <h3>Logos e identidad</h3>
+          <p>Diseño de logo, colores y tipografías para que tu marca se reconozca en todos lados.</p>
+        </div>
+        <div class="service">
+          <div class="service-icon">👕</div>
+          <h3>Camisetas y merch</h3>
+          <p>Diseños listos para estampar en camisetas, con la identidad de tu marca o negocio.</p>
+        </div>
+        <div class="service">
+          <div class="service-icon">💻</div>
+          <h3>Páginas web</h3>
+          <p>Sitios modernos, rápidos y que se ven bien en el celular, para mostrar tu negocio en internet.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE MÍ ===== -->
+    <section id="sobre-mi" class="section about">
+      <h2 class="section-title">Sobre mí</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Soy Mateo, diseñador y desarrollador web. Me gusta ayudar a marcas y empresas
+            a verse bien, desde su logo y su ropa hasta su página en internet.
+          </p>
+          <p>
+            Estudié el bachillerato de Informática con enfoque en diseño web y hoy curso
+            el tercer año de Tecnólogo en Informática en la universidad. Combino lo que aprendo
+            en programación con el diseño para crear proyectos completos: que funcionen bien
+            y que se vean bien.
+          </p>
+
+          <h3 class="about-sub">Formación</h3>
+          <ol class="timeline">
+            <li>
+              <span class="tl-badge">En curso</span>
+              <strong>Tecnólogo en Informática</strong>
+              <span>Universidad · 3.er año</span>
+            </li>
+            <li>
+              <span class="tl-badge done">Completado</span>
+              <strong>Bachillerato de Informática</strong>
+              <span>Enfoque en diseño web</span>
+            </li>
+          </ol>
+        </div>
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Diseño</h3>
+            <ul class="tags"><li>Canva</li><li>Diseño web</li><li>Branding</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Desarrollo web</h3>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="section contact">
+      <h2 class="section-title">¿Trabajamos juntos?</h2>
+      <p class="contact-sub">Cuéntame tu idea y te respondo lo antes posible.</p>
+      <a href="mailto:camilo655.chineppe@gmail.com" class="btn btn-primary btn-big">camilo655.chineppe@gmail.com</a>    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Mateo Chineppe · Diseño y desarrollo web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

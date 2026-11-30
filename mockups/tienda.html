@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mockup — Almacén La Rambla</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1600px; height: 1000px; overflow: hidden; }
+  body {
+    font-family: "Space Grotesk", sans-serif; color: #0f2a3d; position: relative;
+    background:
+      radial-gradient(circle at 78% 40%, rgba(242,181,68,.28), transparent 45%),
+      radial-gradient(ellipse at 10% 100%, rgba(124,196,216,.25), transparent 50%),
+      #f5f3ee;
+  }
+  .info { position: absolute; left: 90px; top: 120px; width: 470px; }
+  .logo { width: 64px; height: 64px; }
+  .eyebrow { margin-top: 26px; font-size: 15px; letter-spacing: .32em; text-transform: uppercase; color: #1f6f8b; font-weight: 500; }
+  .title { font-size: 62px; line-height: 1; font-weight: 700; margin-top: 14px; letter-spacing: -.02em; }
+  .title span { color: #f2b544; }
+  .sub { margin-top: 20px; font-size: 19px; line-height: 1.55; color: #4d5b68; }
+  .feats { list-style: none; margin-top: 30px; display: grid; gap: 13px; }
+  .feats li { display: flex; gap: 14px; align-items: center; font-size: 17px; }
+  .feats i { width: 10px; height: 10px; border-radius: 50%; background: #f2b544; flex: none; box-shadow: 0 0 0 4px rgba(242,181,68,.25); }
+  .tags { margin-top: 34px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .tags span { padding: 8px 16px; border-radius: 999px; background: #0f2a3d; color: #fff; font-size: 14px; }
+
+  .win {
+    position: absolute; background: #fff; border-radius: 12px; overflow: hidden;
+    box-shadow: 0 40px 80px rgba(15,42,61,.25), 0 10px 24px rgba(15,42,61,.12), 0 0 0 1px rgba(15,42,61,.06);
+  }
+  .bar { height: 32px; background: #e9e6df; display: flex; align-items: center; gap: 7px; padding: 0 14px; }
+  .bar b { width: 11px; height: 11px; border-radius: 50%; }
+  .bar b:nth-child(1) { background: #ff6159; } .bar b:nth-child(2) { background: #ffbd2e; } .bar b:nth-child(3) { background: #28c941; }
+  .win img { display: block; width: 100%; }
+  .w-back { left: 870px; top: 70px; width: 620px; }
+  .w-main { left: 600px; top: 200px; width: 800px; z-index: 2; }
+  .w-front { left: 660px; top: 600px; width: 560px; z-index: 3; }
+  .w-front img { height: 270px; object-fit: cover; object-position: top; }
+
+  .foot { position: absolute; bottom: 38px; left: 90px; font-size: 14px; color: #7b8792; letter-spacing: .12em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<div class="info">
+  <svg class="logo" viewBox="0 0 48 48">
+    <rect width="48" height="48" rx="12" fill="#163a52"/>
+    <g stroke="#f2b544" stroke-width="2" stroke-linecap="round"><path d="M24 9v3.5M13.4 13.4l2.4 2.4M34.6 13.4l-2.4 2.4M9 24h3.5M39 24h-3.5"/></g>
+    <path d="M15 27a9 9 0 0 1 18 0z" fill="#f2b544"/>
+    <path d="M9 31.5c3.5-2.6 6.5-2.6 10 0s6.5 2.6 10 0 6.5-2.6 10 0" fill="none" stroke="#7cc4d8" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M13 37c3-2 5.5-2 8.5 0s5.5 2 8.5 0" fill="none" stroke="#7cc4d8" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"/>
+  </svg>
+  <div class="eyebrow">App web · Punto de venta</div>
+  <h1 class="title">Almacén<br>La Rambla<span>.</span></h1>
+  <p class="sub">Sistema de caja y stock para un almacén: vende, calcula el vuelto, controla el inventario y muestra cuánto se ganó.</p>
+  <ul class="feats">
+    <li><i></i>Caja rápida con buscador y vuelto en billetes</li>
+    <li><i></i>Stock con alertas y precio según % de ganancia</li>
+    <li><i></i>Historial de ventas exportable a Excel (CSV)</li>
+    <li><i></i>Resumen del día, semana o mes</li>
+  </ul>
+  <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>LocalStorage</span></div>
+</div>
+
+<div class="win w-back"><div class="bar"><b></b><b></b><b></b></div><img src="tienda/productos.png" alt=""></div>
+<div class="win w-main"><div class="bar"><b></b><b></b><b></b></div><img src="tienda/vender.png" alt=""></div>
+<div class="win w-front"><div class="bar"><b></b><b></b><b></b></div><img src="tienda/resumen.png" alt=""></div>
+
+<div class="foot">Diseño y desarrollo · Mateo Chineppe</div>
+
+</body>
+</html>

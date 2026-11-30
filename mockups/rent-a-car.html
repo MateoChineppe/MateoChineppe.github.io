@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mockup — Sistema Rent-A-Car</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1600px; height: 1000px; overflow: hidden; }
+  body {
+    font-family: "Space Grotesk", sans-serif; color: #fff; position: relative;
+    background:
+      radial-gradient(ellipse at 75% 50%, rgba(100,135,139,.45), transparent 60%),
+      linear-gradient(150deg, #2f3346 0%, #1d1f2c 100%);
+  }
+  .info { position: absolute; left: 90px; top: 130px; width: 470px; }
+  .eyebrow { font-size: 15px; letter-spacing: .32em; text-transform: uppercase; color: #9fbcc4; font-weight: 500; }
+  .title { font-size: 66px; line-height: 1; font-weight: 700; margin-top: 16px; letter-spacing: -.02em; }
+  .title span { color: #b8ccd7; }
+  .sub { margin-top: 22px; font-size: 19px; line-height: 1.55; color: #b9c2cf; }
+  .feats { list-style: none; margin-top: 34px; display: grid; gap: 14px; }
+  .feats li { display: flex; gap: 14px; align-items: center; font-size: 17px; color: #e7ebf1; }
+  .feats i { width: 10px; height: 10px; background: #b8ccd7; flex: none; transform: rotate(45deg); }
+  .tags { margin-top: 38px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .tags span { padding: 8px 16px; border: 1px solid rgba(184,204,215,.35); font-size: 14px; color: #cfdbe2; }
+
+  /* ventanas de navegador */
+  .win {
+    position: absolute; background: #e9eef2; border-radius: 12px; overflow: hidden;
+    box-shadow: 0 40px 80px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.06);
+  }
+  .bar { height: 34px; background: #d5dde3; display: flex; align-items: center; gap: 7px; padding: 0 14px; }
+  .bar b { width: 11px; height: 11px; border-radius: 50%; background: #c3ccd3; }
+  .bar b:nth-child(1) { background: #ff6159; } .bar b:nth-child(2) { background: #ffbd2e; } .bar b:nth-child(3) { background: #28c941; }
+  .bar u { text-decoration: none; margin-left: 14px; flex: 1; height: 20px; border-radius: 6px; background: #f3f6f8; font-size: 11px; color: #6b7a86; display: flex; align-items: center; padding-left: 10px; }
+  .win img { display: block; width: 100%; }
+
+  .w-main { left: 610px; top: 180px; width: 760px; z-index: 2; }
+  .w-back { left: 820px; top: 90px; width: 640px; opacity: .97; }
+  .w-front { left: 1010px; top: 540px; width: 520px; z-index: 3; }
+  .w-front img { height: 260px; object-fit: cover; object-position: top; }
+
+  .foot { position: absolute; bottom: 38px; left: 90px; font-size: 14px; color: #8f9cad; letter-spacing: .12em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+
+<div class="info">
+  <div class="eyebrow">Sistema web · Gestión</div>
+  <h1 class="title">Rent-A-Car<span>.</span></h1>
+  <p class="sub">Sistema para un local de alquiler de autos: administra clientes, registra alquileres y devoluciones y muestra reportes del negocio.</p>
+  <ul class="feats">
+    <li><i></i>Alta, edición y baja de clientes</li>
+    <li><i></i>Alquileres con vehículos disponibles y precio por día</li>
+    <li><i></i>Registro de devoluciones</li>
+    <li><i></i>Reportes: autos más alquilados e ingresos por categoría</li>
+  </ul>
+  <div class="tags"><span>PHP</span><span>MySQL</span><span>PDO</span><span>HTML / CSS</span><span>JavaScript</span></div>
+</div>
+
+<div class="win w-back">
+  <div class="bar"><b></b><b></b><b></b><u>localhost/rent_a_car/reportes/</u></div>
+  <img src="rent-a-car-moderno/reportes.png" alt="">
+</div>
+<div class="win w-main">
+  <div class="bar"><b></b><b></b><b></b><u>localhost/rent_a_car/</u></div>
+  <img src="rent-a-car-moderno/index.png" alt="">
+</div>
+<div class="win w-front">
+  <div class="bar"><b></b><b></b><b></b><u>localhost/rent_a_car/clientes/listar.php</u></div>
+  <img src="rent-a-car-moderno/clientes.png" alt="">
+</div>
+
+<div class="foot">Mateo Chineppe y Lucas Tapia</div>
+
+</body>
+</html>
