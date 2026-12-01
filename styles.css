@@ -152,19 +152,28 @@ a { color: inherit; text-decoration: none; }
 
 /* ===== LOGOS ===== */
 .section-sub { color: var(--muted); margin: -20px 0 32px; font-size: 1.05rem; }
-.logo-grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
-.logo-tile {
-  display: flex; flex-direction: column; padding: 0; cursor: zoom-in; text-align: left;
-  background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
-  overflow: hidden; font: inherit; color: inherit;
-  transition: transform .25s, border-color .25s, box-shadow .25s;
+.logo-grid {
+  display: grid; gap: 14px; max-width: 920px;
+  grid-template-columns: repeat(5, 1fr);
 }
-.logo-tile img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; transition: transform .4s; }
-.logo-tile:hover, .logo-tile:focus-visible { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 14px 30px rgba(0,0,0,.35); outline: none; }
-.logo-tile:hover img { transform: scale(1.04); }
-.logo-cap { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px 14px; position: relative; background: var(--bg-card); }
-.logo-cap strong { font-family: "Space Grotesk", sans-serif; font-size: 1rem; }
-.logo-cap small { color: var(--muted); font-size: .82rem; }
+.logo-tile {
+  position: relative; display: block; padding: 0; cursor: zoom-in;
+  aspect-ratio: 1; border: 0; border-radius: 14px; overflow: hidden;
+  background: var(--bg-card); font: inherit; color: #fff; text-align: left;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.06);
+  transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s;
+}
+.logo-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.logo-tile:hover, .logo-tile:focus-visible {
+  transform: translateY(-4px); outline: none;
+  box-shadow: 0 0 0 2px var(--accent), 0 16px 32px rgba(0,0,0,.45);
+}
+.logo-tile:hover img, .logo-tile:focus-visible img { transform: scale(1.06); }
+/* el nombre no se muestra sobre el logo (se ve en la vista ampliada), pero lo leen los lectores de pantalla */
+.logo-cap {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
 
 /* vista ampliada */
 .lightbox {
@@ -186,6 +195,10 @@ a { color: inherit; text-decoration: none; }
 }
 .lb-nav:hover, .lb-close:hover { background: rgba(255,255,255,.18); }
 .lb-close { position: absolute; top: 20px; right: 20px; font-size: 1.6rem; }
+
+@media (max-width: 900px) and (min-width: 761px) {
+  .logo-grid { grid-template-columns: repeat(4, 1fr); }
+}
 
 /* ===== SERVICIOS ===== */
 .services { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
@@ -253,8 +266,8 @@ a { color: inherit; text-decoration: none; }
   .nav-links a { padding: 16px 24px; }
   .about-grid { grid-template-columns: 1fr; gap: 24px; }
   .section { padding: 70px 20px; }
-  .logo-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-  .logo-cap { padding: 10px 12px 12px; }
+  .logo-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .logo-tile { border-radius: 10px; }
   .lightbox { flex-wrap: wrap; align-content: center; }
   .lightbox figure { order: -1; width: 100%; display: flex; flex-direction: column; align-items: center; }
   .lightbox img { width: 88vw; }
